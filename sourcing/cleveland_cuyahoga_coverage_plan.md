@@ -17,8 +17,8 @@ Adjacent counties are listed as a **separate later expansion queue**, not part o
 | 2 | 44103 | Hough, St. Clair-Superior, Asiatown/Goodrich-Kirtland Park — public capture recorded; status preflight pending |
 | 3 | 44104 | Central, Kinsman, Fairfax edge — public capture recorded; status preflight and county-wide dedupe pending |
 | 4 | 44105 | Slavic Village, North Broadway, South Broadway, Union-Miles edge — public capture recorded; status preflight pending |
-| 5 | 44106 | University Circle, Fairfax, Little Italy edge — **next zone** |
-| 6 | 44108 | Glenville, St. Clair-Superior edge |
+| 5 | 44106 | University Circle, Fairfax, Little Italy edge — public capture recorded; status preflight pending |
+| 6 | 44108 | Glenville, St. Clair-Superior edge — **next zone** |
 | 7 | 44109 | Old Brooklyn, South Broadway, Brooklyn Centre edge |
 | 8 | 44110 | Collinwood, Nottingham, St. Clair-Superior edge |
 | 9 | 44111 | West Boulevard, Jefferson, Kamm's Corners / West Park edge — public scan recorded; same-day MLS/broker status checks and conflict resolution pending |
