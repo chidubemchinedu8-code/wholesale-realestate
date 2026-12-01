@@ -22,8 +22,8 @@ Adjacent counties are listed as a **separate later expansion queue**, not part o
 | 7 | 44109 | Old Brooklyn, South Broadway, Brooklyn Centre edge — public capture recorded; temporal/direct-status, legal-use, rent, and fact preflight pending |
 | 8 | 44110 | Collinwood, Nottingham, St. Clair-Superior edge — public capture recorded; temporal/direct-status, legal-use, price, rent, occupancy, FSBO, and fact preflight pending |
 | 9 | 44111 | West Boulevard, Jefferson, Kamm's Corners / West Park edge — public scan recorded; same-day MLS/broker status checks and conflict resolution pending |
-| 10 | 44113 | Ohio City, Tremont, Duck Island, Flats edge — **next zone** |
-| 11 | 44114 / 44115 | Downtown, Flats, Campus District — fee-simple 1–4 unit screen only; exclude condos/commercial |
+| 10 | 44113 | Ohio City, Tremont, Duck Island, Flats edge — public capture recorded; temporal/direct-status, legal-use, parcel, price, rent, occupancy, FSBO, and fact preflight pending |
+| 11 | 44114 / 44115 | Downtown, Flats, Campus District — **next zone**; fee-simple 1–4 unit screen only; exclude condos/commercial |
 | 12 | 44120 | Buckeye-Shaker, Mt. Pleasant, Lee-Harvard edge |
 | 13 | 44125 | North Broadway / city edge; normalize separately from Garfield Heights records |
 | 14 | 44127 | Tremont, Clark-Fulton, Industrial Valley edge |
