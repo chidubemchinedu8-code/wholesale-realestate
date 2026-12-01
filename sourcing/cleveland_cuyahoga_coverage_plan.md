@@ -13,15 +13,15 @@ Adjacent counties are listed as a **separate later expansion queue**, not part o
 
 | Run order | ZIP / cluster | Neighborhood focus |
 |---:|---|---|
-| 1 | 44102 | Detroit-Shoreway, Edgewater, Cudell, West Boulevard edge |
-| 2 | 44103 | Hough, St. Clair-Superior, Asiatown/Goodrich-Kirtland Park |
-| 3 | 44104 | Central, Kinsman, Fairfax edge |
-| 4 | 44105 | Slavic Village, North Broadway, South Broadway, Union-Miles edge |
+| 1 | 44102 | Detroit-Shoreway, Edgewater, Cudell, West Boulevard edge — public capture recorded; status preflight pending |
+| 2 | 44103 | Hough, St. Clair-Superior, Asiatown/Goodrich-Kirtland Park — public capture recorded; status preflight pending |
+| 3 | 44104 | Central, Kinsman, Fairfax edge — public capture recorded; status preflight and county-wide dedupe pending |
+| 4 | 44105 | Slavic Village, North Broadway, South Broadway, Union-Miles edge — **next zone** |
 | 5 | 44106 | University Circle, Fairfax, Little Italy edge |
 | 6 | 44108 | Glenville, St. Clair-Superior edge |
 | 7 | 44109 | Old Brooklyn, South Broadway, Brooklyn Centre edge |
 | 8 | 44110 | Collinwood, Nottingham, St. Clair-Superior edge |
-| 9 | 44111 | West Boulevard, Jefferson, Kamm's Corners / West Park edge — capture begun; conflict queue remains |
+| 9 | 44111 | West Boulevard, Jefferson, Kamm's Corners / West Park edge — public scan recorded; same-day MLS/broker status checks and conflict resolution pending |
 | 10 | 44113 | Ohio City, Tremont, Duck Island, Flats edge |
 | 11 | 44114 / 44115 | Downtown, Flats, Campus District — fee-simple 1–4 unit screen only; exclude condos/commercial |
 | 12 | 44120 | Buckeye-Shaker, Mt. Pleasant, Lee-Harvard edge |
