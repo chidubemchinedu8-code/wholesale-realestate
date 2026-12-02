@@ -12,8 +12,9 @@ The recheck used exact-address and MLS-number searches against public MLS Now-ba
 
 - **14 addresses rechecked**.
 - **0 addresses captured** in `cleveland_cuyahoga_master_capture_index.csv`.
-- **0 contacts, offers, ARVs, repair budgets, MAOs, or underwriting actions.**
-- **6 addresses** have an apparent active MLS Now-backed listing in public search results, but still lack same-day listing-broker confirmation; they remain a broker-verification queue rather than captures.
+- **6 status-only broker/office email requests sent** for the apparent-active records; no offers were made.
+- **0 addresses captured, ARVs, repair budgets, MAOs, or underwriting actions.**
+- **6 addresses** have an apparent active MLS Now-backed listing in public search results and a same-day confirmation request pending; they remain a broker-verification queue rather than captures.
 - **8 addresses** have a material public conflict, an apparent stale/sold result, or a pending/active ambiguity and must not be contacted or captured from public snippets.
 
 Some indexed pages surfaced timestamps after the 2026-11-15 screen date. Those future-dated results were treated as unusable rather than as current evidence.
@@ -25,7 +26,7 @@ Some indexed pages surfaced timestamps after the 2026-11-15 screen date. Those f
 | 44112 | **1876 Penrose Ave, East Cleveland** — #5248424 | Multiple public MLS Now-backed pages consistently return $89,900, 4 beds/2 baths, duplex, and an active/new-listing result; public remarks retain curb-offer and hold-harmless access limits. | **Broker confirmation still required.** Do not infer inspection access, systems, unit count, or city requirements. |
 | 44112 | **13921 Mayfair Ave, East Cleveland** — #5236608 | Same MLS number appears in public feeds, but one indexed feed shows $47,500 while another shows $29,900; public square-footage data also conflicts. | **Hold — conflicting public facts.** No capture or contact from snippets. |
 | 44123 | **20404 Fuller Ave, Euclid** — #5256166 | Exact-address public MLS Now-backed results consistently show $98,000, 3/1, 912 sf, and a new/current-looking listing. Public remarks still state estate, needs work, and as-is. | **Broker confirmation still required.** Status signal is stronger, but no capture without direct confirmation and POS/access review. |
-| 44123 | **931 E 245th St, Euclid** — #5246079 | Public MLS-backed results consistently show $99,900 and an active/new listing. Public sources attach different brokerage attribution and report major plumbing/HVAC, structural/foundation, cosmetic, and POS exposure. | **Broker confirmation + safety/POS gate required.** Not a cosmetic screen; no capture or outreach from snippets. |
+| 44123 | **931 E 245th St, Euclid** — #5246079 | Public MLS-backed results consistently show $99,900 and an active/new listing. Public sources attach different brokerage attribution and report major plumbing/HVAC, structural/foundation, cosmetic, and POS exposure. | **Broker request sent; confirmation + safety/POS gate pending.** Not a cosmetic screen; no capture from snippets. |
 | 44123 | **380 E 211th St, Euclid** — #5262875 | Exact-address MLS Now-backed IDX results show active at $98,000, 3/1.5, 2,092 total reported sf, cash terms, vacant occupancy, and fixer condition. | **Broker confirmation still required.** Keep cash/vacant/condition details as unverified until broker response and authorized access. |
 | 44124 | **2050 Aldersgate Dr, Lyndhurst** — #5188417 | Public results disagree: sources show active / for sale at different asks, while other MLS Now-backed pages show pending at $199,900. Some retrieved pages were dated after this screen date. | **Hold — status/price conflict.** No capture or contact. |
 | 44137 | **5314 Kohout St, Maple Heights** — #5254859 | Public MLS Now-backed results consistently return a new listing at $39,900, 1/1, 594 sf, broker Reafco. Prior public remarks contain tenant/POS/curb-offer constraints. | **Broker confirmation still required.** Obtain lease/ledger, POS reports, violations, access protocol, and contractor-source documents before capture. |
@@ -51,6 +52,12 @@ For the six addresses with an apparent active public MLS Now-backed record (1876
 
 For all eight hold items, first require a broker/MLS status reconciliation; do not use publicly indexed agent details to initiate outreach.
 
+### Status requests sent — pending response
+
+On 2026-11-15, status-only emails were sent to the public listing representative or listing office for these six apparent-active records: 1876 Penrose (#5248424), 20404 Fuller (#5256166), 931 E 245th (#5246079), 380 E 211th (#5262875), 5314 Kohout (#5254859), and 19201 Shawnee (#5246949).
+
+Each message requested current status, asking price, DOM/CDOM, access and proof-of-funds requirements, complete remarks/disclosures, and applicable POS/municipal/violation documentation. No offer, inspection request, assignment proposal, financial representation, or access request was made. Direct status confirmation is pending a response; no response was assumed or fabricated.
+
 ## Public sources rechecked
 
 These are evidence locations, not proof of present status:
@@ -74,8 +81,9 @@ These are evidence locations, not proof of present status:
 |---|---|
 | Public MLS Now-backed/IDX recheck of 14 discovery records | Complete |
 | Canonical capture changes | None — gate not met |
-| Broker, seller, tenant, court, or municipal outreach | None |
-| Direct broker or authenticated MLS confirmation | Still outstanding |
+| Broker outreach for six apparent-active items | Status-only requests sent; awaiting responses |
+| Seller, tenant, court, or municipal outreach | None |
+| Direct broker or authenticated MLS confirmation | Pending — no response assumed |
 | Offer, ARV, rehab, rent, or underwriting work | Not started |
 
-The only remaining next step in this queue is a direct, same-day listing-broker or authenticated MLS confirmation for the six apparent-active items. The other eight must remain on hold until their public contradictions are reconciled.
+The remaining action is to record a direct, same-day listing-broker or authenticated-MLS confirmation when received for the six apparent-active items. The other eight must remain on hold until their public contradictions are reconciled.
