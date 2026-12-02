@@ -135,4 +135,4 @@ The following URLs were reviewed on 2026-11-15. Listing feeds can be delayed, st
 | Seller/agent/tenant contact | None made |
 | ARV, rehab, MAO, offer, or underwriting | Not started |
 
-**Plan-level outcome:** initial public-web coverage is now complete across the **45 valid ZIPs** in the Cuyahoga coverage plan. The next permissible phase is direct-current listing verification for the queue above, followed by capture only for listings that pass that gate.
+**Plan-level outcome:** initial public-web coverage is now complete across the **45 valid ZIPs** in the Cuyahoga coverage plan. A public MLS-backed status recheck of the queue was subsequently completed in `cleveland_cuyahoga_final_7_zip_status_recheck_2026-11-15.md`; it did not meet the direct broker/authenticated-MLS gate for any capture. The remaining permissible phase is same-day direct listing-broker or authenticated-MLS confirmation, followed by capture only for listings that pass that gate.
