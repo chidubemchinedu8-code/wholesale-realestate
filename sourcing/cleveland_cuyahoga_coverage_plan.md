@@ -3,6 +3,10 @@
 **Plan date:** 2026-11-15
 **Phase:** Property capture only. No ARV, rehab budget, MAO, offer, contact, draft, buyer marketing, or underwriting until the capture-and-deduplication pass is complete.
 
+**Status update — 2026-11-15:** All **45 valid ZIP codes** in this plan have received an initial public-web screen. This remains a discovery-level coverage statement, not a direct MLS/broker verification, candidate-capture, underwriting, or buy recommendation. The final pass covered 44112, 44117, 44119, 44123, 44124, 44137, and 44146; see `cleveland_cuyahoga_final_7_zip_preflight_2026-11-15.md` for its public-result and conflict log.
+
+**ZIP correction:** `44150` was removed from the Westlake cluster. It is not included in the current Cuyahoga ZIP listing checked during the final pass, and public Westlake listing results resolve to 44145. This is a plan-data correction—not a completed property screen.
+
 ## Execution boundary and order
 
 The current run covers **Cuyahoga County, Ohio**, with Cleveland city ZIP/neighborhood clusters first, then the surrounding Cuyahoga municipalities. This preserves the user's ZIP-by-ZIP/neighborhood-by-neighborhood instruction without silently treating a city name as a single ZIP.
@@ -53,7 +57,7 @@ Adjacent counties are listed as a **separate later expansion queue**, not part o
 | 28 | 44131 | Seven Hills and Independence |
 | 29 | 44136 / 44149 | Strongsville |
 | 30 | 44138 | Olmsted Falls and Olmsted Township |
-| 31 | 44140 / 44145 / 44150 | Bay Village and Westlake |
+| 31 | 44140 / 44145 | Bay Village and Westlake |
 | 32 | 44141 / 44147 | Brecksville and Broadview Heights |
 | 33 | 44142 | Brook Park |
 | 34 | 44017 | Berea |
