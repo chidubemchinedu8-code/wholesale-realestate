@@ -21,20 +21,23 @@ The public cards returned inconsistent or temporally unreliable listing-cycle in
 
 | Inventory bucket | Count | Addresses | Treatment |
 |---|---:|---|---|
-| **Current public active — preliminary** | **3** | 12010 Farringdon; 3216 W 95th; 2166 W 93rd | Retained only for the next eligibility gate. Each has a dated, broker/MLS public page showing an active status and worklist-matching core facts; status must be rechecked at that gate. None has been underwritten. |
+| Current public active | **0** | — | No row has contemporaneous, internally consistent direct public listing evidence sufficient for an active designation on 2026-11-15. |
+| Pending / unavailable | 1 | 3216 W 95th | Direct broker/MLS page for MLS 5245168 showed **Pending** and was last updated 2026-11-06. Do not underwrite unless a later direct record establishes a new active cycle. |
 | Sold/off-market public record | 2 | 9206 Miles; 10606 Olivet | Segregated from the active path unless a newer direct MLS relist is independently established. |
 | Excluded nonstandard path | 2 | 3654 E 53rd; 710 Linn | 3654 E 53rd remains mixed-use/storefront excluded. 710 Linn carries a public no-wholesalers restriction, so it cannot enter the ordinary assignment/wholesale lane. |
-| Unresolved or hold | 44 | All other source ranks | Includes no-exact-listing results, stale syndication, price/listing-cycle conflicts, material fact conflicts, existing canonical holds, safety/remediation, property identity, legal use, tenancy/access, and estate/code/POS/title gates. No row in this bucket may advance to underwriting. |
+| Unresolved or hold | 46 | All other source ranks | Includes no-exact-listing results, stale/future-dated syndication, price/listing-cycle conflicts, material fact conflicts, existing canonical holds, safety/remediation, property identity, legal use, tenancy/access, and estate/code/POS/title gates. No row in this bucket may advance to underwriting. |
 
-### Current-public-active preliminary set
+### Direct-page recheck correction
 
-| Rank | Address | Dated direct public evidence retained | Why it is not yet an acquisition candidate |
+Three rows initially appeared active-stated in retained public cards. Direct rechecks changed that result:
+
+| Rank | Address | Recheck result | Treatment |
 |---:|---|---|---|
-| 40 | 12010 Farringdon Ave | Broker/MLS page for MLS 5252574, active at $95,000, 2 bed / 1 bath / 900 sf; page dated 2026-10-24. | Verify status again, extra-lot inclusion, as-is condition, scope, code/POS, and systems. |
-| 43 | 3216 W 95th St | Broker/MLS pages for MLS 5245168, active at $99,900, 3 bed / 1 bath / 1,440 sf; pages dated 2026-09-30 and 2026-10-12. | Confirm condition/systems/code-POS and reconcile above-grade versus total/basement area before underwriting. |
-| 45 | 2166 W 93rd St | Broker/MLS pages for an active $110,000 cycle, 3 bed / 1 bath / 1,342 sf. | Reconfirm listing status and demonstrate a condition-matched, exit-specific all-in-basis discount before any fair-condition analysis. |
+| 40 | 12010 Farringdon Ave | Direct broker page displayed Active at $75,000 but a **2026-12-04** update—after this scan—and conflicts with the prior $95,000 public card. | Unresolved temporal/price conflict; extra vacant lot also makes the path nonstandard. |
+| 43 | 3216 W 95th St | Direct broker page showed **Pending**, last updated **2026-11-06**. | Pending/unavailable, not active. |
+| 45 | 2166 W 93rd St | Direct broker page displayed Active but a **2026-12-06** data update—after this scan—and a 2-bath narrative versus 1-bath structured facts. | Unresolved temporal/material-fact conflict. |
 
-`3716 E 50th` is the only scanned record with retained broker IDX evidence specifically showing **Contingent**. It is treated as unavailable pending, not as an active opportunity. It also has material price and size conflicts with the worklist.
+`3716 E 50th` also has retained broker IDX evidence showing **Contingent** and remains unavailable pending. It has material price and size conflicts with the worklist.
 
 The detailed CSV's `status_inventory_bucket` column is the authoritative machine-readable partition.
 
@@ -48,4 +51,4 @@ The detailed CSV's `status_inventory_bucket` column is the authoritative machine
 
 ## Next controlled action
 
-The status scan is complete. Do **not** source a new property pull or underwrite the 44 unresolved/hold rows. If work continues, start only with the three `current_public_active_preliminary` rows, in rank order, by applying the standard-path eligibility screen and rechecking current status immediately before analysis. A row that fails that recheck returns to the unresolved inventory. No dossier, comp set, repair budget, MAO, contact enrichment, or outreach has been created in this scan.
+The status scan and direct-page recheck are complete. The separate status-gated eligibility check is at `cuyahoga_active_preliminary_eligibility_2026-11-15.md`; it found zero current-active, standard-path candidates. Do **not** underwrite any worklist row or source a new property pull from this list. A future analysis may start only after a contemporaneous direct broker/MLS page cures the applicable status and material-fact gate, then passes the ordinary-path eligibility screen. No dossier, comp set, repair budget, MAO, contact enrichment, or outreach has been created in this scan.
