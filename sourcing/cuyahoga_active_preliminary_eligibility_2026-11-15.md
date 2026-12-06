@@ -1,7 +1,7 @@
 # Cuyahoga Status-Gated Eligibility Check
 
-**Date:** 2026-11-15  
-**Input:** `cuyahoga_current_status_scan_results_2026-11-15.csv`  
+**Date:** 2026-11-15
+**Input:** `cuyahoga_current_status_scan_results_2026-11-15.csv`
 **Detailed table:** `cuyahoga_active_preliminary_eligibility_2026-11-15.csv`
 
 ## Result
