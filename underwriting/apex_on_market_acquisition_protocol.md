@@ -17,17 +17,33 @@ Retail/resale and rental/BRRRR analyses are always separate. A rent or income cl
 
 A candidate may enter preliminary analysis only when public discovery indicates a fee-simple residential SFH, duplex, triplex, or fourplex and the source has enough listing detail to document why it was screened.
 
-### Distress discovery matrix
+### Distress and fair-condition discovery matrix
 
-Search and preserve the exact public language that triggered the review. Use these categories:
+Search and preserve the exact public language that triggered the review. The target is not limited to severe distress: a **fair-condition property with a verifiable discount** can be an eligible acquisition candidate when its public basis, condition evidence, and exit-specific economics are supportable.
 
 | Category | Examples of public discovery language |
 |---|---|
 | Physical condition / rehab | `as-is`, `sold as is`, `TLC`, `handyman special`, `fixer`, `sweat equity`, `bring your tools`, `bring your contractor`, `deferred maintenance`, `gut rehab`, `complete rehab`, `full renovation`, `needs updating`, `water damage`, `roof leak`, `fire damage`, `value add`, `great bones` |
+| Fair-condition / light-value-add | `well maintained`, `clean`, `solid`, `good bones`, `original condition`, `dated`, `needs cosmetic updates`, `move-in ready`, `tenant occupied`, `income producing`, `long-term owner`, `estate condition`, `priced below market` |
 | Financing constraint | `cash only`, `no FHA`, `cash or conventional only`, `will not qualify for financing`, `non-warrantable`, `investor special`, `investors only`, `hard money or cash`, `proof of funds required` |
 | Seller situation / timing | `estate sale`, `probate`, `court approval`, `inherited`, `heirs selling`, `motivated seller`, `bring all offers`, `make an offer`, `priced to sell`, `priced below market`, `must sell`, `vacant`, `immediate occupancy`, `liquidating`, `portfolio liquidation`, `owner retiring` |
+| Market discount signal | documented price reduction, extended days on market, returned-to-market history, public financing/occupancy constraint, or public ask below a reconciled **condition-matched** closed-sale screen |
 
-Do not convert a keyword into a claim about the seller, property, legal status, or motivation. Quote it and attribute it to the public listing.
+Do not convert a keyword into a claim about the seller, property, legal status, or motivation. Quote it and attribute it to the public listing. Marketing words such as `well maintained`, `move-in ready`, or `priced below market` do not independently prove condition or a discount.
+
+### Fair-condition discount lane
+
+A property can be placed in the fair-condition lane when the public evidence suggests it is functional or generally maintained, yet its all-in basis may be discounted enough to support a light-refresh resale, rental hold, or other documented business plan. This lane is intended to capture overlooked properties that do not need a heavy rehab—not to pay retail for a cosmetic narrative.
+
+Before describing a fair-condition property as discounted, document all of the following:
+
+1. A current public ask/listing-status input and any observable price-change or market-time history.
+2. Three to five recent **condition-matched** closed sales for the intended exit. Renovated sales may establish an upside scenario, but they do not establish the present value of a fair-condition/as-is subject.
+3. A visible all-in working basis: asking-price scenario plus supported light-refresh, closing, carry, code/POS, and other known scenario costs. Unknown costs stay as a hold, not zero.
+4. A measurable buffer to the appropriate exit-specific screen after the above costs. A list price below a ZIP median, AVM, other list price, or renovated comp alone is not a verified discount.
+5. Condition, legal use/unit count, occupancy, systems, title, and status fact cures before an offer decision.
+
+A fair-condition candidate may be **conditional low-basis** only when that buffer survives conservative inputs. If it does not, label it `no demonstrated discount at public terms` or `pending fact cure`. The retail-resale MAO gate in Section 3 still applies whenever a 70-percent-rule scenario is shown; use a supported light/refresh scope rather than pretending the property needs a full rehab. Rental/BRRRR support must remain a separate rent, NOI, and stabilized-value analysis.
 
 ### Automatic disqualification or hold
 
@@ -117,8 +133,9 @@ Publish this card only for a candidate that passes the applicable evidence gates
 ### 📍 [Street address, City, State, ZIP] — preliminary public-data screen
 * **List Price:** $[public input] | **Days on Market (DOM):** [public input/date basis] | **Price Reductions:** [public input or not public]
 * **Property Details:** [public beds] Beds | [public baths] Baths | [public above-grade sqft] SqFt | Year Built: [public input]
-* **Identified Distress Triggers:** [exact publicly quoted keywords]
-* **Property Condition Assessment:** [two sentences limited to visible/publicly described observations; unknowns clearly stated]
+* **Identified Distress / Discount Triggers:** [exact publicly quoted keywords and/or price-history/market-time facts]
+* **Property Condition Assessment:** [two sentences limited to visible/publicly described observations; state whether fair-condition/light-value-add, major rehab, or unknown]
+* **Discount Test:** [condition-matched all-in-basis comparison and buffer, or `not demonstrated / pending fact cure`]
 
 ---
 
@@ -158,7 +175,8 @@ Publish this card only for a candidate that passes the applicable evidence gates
 ## 6. Quality-control checklist before publication
 
 - [ ] The property type/path is eligible and all exclusion checks are documented.
-- [ ] Exact distress language and direct public source are preserved.
+- [ ] Exact distress/fair-condition language and direct public source are preserved.
+- [ ] A fair-condition candidate has a documented, exit-specific all-in-basis buffer; otherwise it is not labeled discounted.
 - [ ] ARV has three to five recent, condition-matched, property-type-matched closed sales—or ARV is withheld.
 - [ ] Retail and rental/BRRRR views remain separate.
 - [ ] Repair scope is supported or marked pending; it is not presented as a bid.
